@@ -9,18 +9,18 @@
 # ============================================================
 
 # --- Backend API ---
-fastapi==0.162.0
-uvicorn[standard]==0.54.0
-pydantic==2.14.3
-pydantic-settings==2.16.2
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
 
 # --- Cơ sở dữ liệu ---
-sqlalchemy==2.1.8
+sqlalchemy==2.1.9
 alembic==1.20.1
-pymysql==1.2.3
+pymysql==1.2.4
 
 # --- Xác thực & phân quyền ---
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 bcrypt==4.3.0
 python-jose[cryptography]==3.5.0
 
@@ -29,7 +29,7 @@ python-dotenv==1.2.4
 requests==2.34.2
 
 # --- Giao diện desktop ---
-PySide6==6.12.0
+PySide6==6.12.1
 
 # --- Báo cáo & xuất file ---
 openpyxl==3.1.5
